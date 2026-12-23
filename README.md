@@ -9,7 +9,7 @@ Sou um desenvolvedor com **+8 anos de experiência** no ecossistema **Java e Kot
 
 ---
 
-💼 Minha atividade do dia a dia fica no meu perfil profissional: @danielfaria-art
+💼 Minha atividade do dia a dia fica no meu perfil profissional: ![@danielfaria-art](https://github.com/danielfaria-art)
 
 Aqui ficam meus projetos pessoais e estudos.
 
